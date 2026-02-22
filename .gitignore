@@ -1,0 +1,20 @@
+# Build artifacts
+*.o
+*.out
+url_shortener
+
+# Databases and SQLite runtime files
+*.db
+*.db-shm
+*.db-wal
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editor/OS files
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
